@@ -1,13 +1,13 @@
-# Basketball_Game
+# 🏀 Basketball Game
 
 
 
-Name: Mehedi Hassan Prince
-Student ID:11230321512
-Section: 7A
-Course Code:** 4108
-Course Title:  Computer Graphics and Multimedia System
- 
+- **Name:** Mehedi Hassan Prince
+- **Student ID:** 11230321512
+- **Section:** 7A
+- **Course Code:** 4108
+- **Course Title:** Computer Graphics and Multimedia System
+- 
 
 ## About the Game
 
